@@ -9,24 +9,24 @@ L1 ucomp_files table
 min(date_obs) | max(date_obs) | obs_plan | min(ntunes) | max(ntunes) | count(*) | Description
 -- | -- | -- | -- | -- | -- | --
 Waves |  |  |  |  | |
-2021-09-23 20:47:58 | 2025-03-24 21:03:55 | waves_1074_1hour.cbk | 3 | 3 | 76188  | 1 hour waves program
-2021-08-26 21:57:36 | 2021-09-22 19:30:35 | waves_1074_1hour.ckb | 3 | 3 | 5847  | 1 hour waves program
+2021-09-23 20:47:58 | 2025-03-24 21:03:55 | waves_1074_1hour.cbk | 3 | 3 | 26268 | 1 hour waves program
+2021-08-26 21:57:36 | 2021-09-22 19:30:35 | waves_1074_1hour.ckb | 3 | 3 | 1963  | 1 hour waves program
 Synoptic no flats |  |  |  | | |
-2022-04-13 17:41:11 | 2022-11-26 0:49:43 | all_wavelength_coronal.cbk | 3 | 13 | 27515 | Synoptics program
-2021-09-23 18:55:33 | 2022-04-12 20:07:26 | all_wavelenght_coronal.cbk | 3 | 13 | 23002 | Synoptics program
-2021-07-15 17:31:43 | 2021-09-22 18:18:41 | all_coronal_7.ckb | 7 | 7 | 8368 | Synoptics program with 7 tunings
+2022-04-13 17:41:11 | 2022-11-26 0:49:43 | all_wavelength_coronal.cbk | 3 | 13 | 8724 | Synoptics program
+2021-09-23 18:55:33 | 2022-04-12 20:07:26 | all_wavelenght_coronal.cbk | 3 | 13 | 7604 | Synoptics program
+2021-07-15 17:31:43 | 2021-09-22 18:18:41 | all_coronal_7.ckb | 7 | 7 | 3637 | Synoptics program with 7 tunings
 Synoptic with flats |  |  |  | | |
-2022-05-17 18:17:33 | 2022-08-16 19:49:27 | poor-weather-coronal-with-flats.cbk | 3 | 3 | 159 | Synoptics program with mixed flats
-2024-04-09 19:05:37 | 2024-04-09 19:24:57 | feXIII_cross_calibration.cbk | 7 | 8 | 12 | | Eclipse cross calibration
-2025-03-22 22:13:07 | 2025-03-24 20:15:46 | synoptic-original-lines.cbk | 5 | 5 | 41 | Synoptics program with mixed flats
-2024-04-09 18:00:09 | 2024-04-09 21:46:58 | synoptic-old.cbk | 5 | 5 | 35 | Synoptics program with mixed flats
+2022-05-17 18:17:33 | 2022-08-16 19:49:27 | poor-weather-coronal-with-flats.cbk | 3 | 3 | 50 | Synoptics program with mixed flats
+2024-04-09 19:05:37 | 2024-04-09 19:24:57 | feXIII_cross_calibration.cbk | 7 | 8 | 4| | Eclipse cross calibration
+2025-03-22 22:13:07 | 2025-03-24 20:15:46 | synoptic-original-lines.cbk | 5 | 5 | 14 | Synoptics program with mixed flats
+2024-04-09 18:00:09 | 2024-04-09 21:46:58 | synoptic-old.cbk | 5 | 5 | 12 | Synoptics program with mixed flats
 Lyot filter tuning scans on the corona  |  |  |  | | |
-2022-11-19 17:58:32 | 2022-11-24 17:53:51 | new_wave_scan.cbk | 5 | 21 | 78 | Tuning scans to find 2022 new filters
-2021-09-17 20:25:09 | 2021-09-19 17:54:56 | 691_Scan_coronal.ckb | 21 | 21 | 12 | Tuning scans to find any 691
-2024-03-30 20:41:28 | 2024-03-30 21:11:33 | oldLineFineScan.cbk | 7 | 9 | 5 | Tuning scans to find lava flow drift
+2022-11-19 17:58:32 | 2022-11-24 17:53:51 | new_wave_scan.cbk | 5 | 21 | 30 | Tuning scans to find 2022 new filters
+2021-09-17 20:25:09 | 2021-09-19 17:54:56 | 691_Scan_coronal.ckb | 21 | 21 | 6 | Tuning scans to find any 691
+2024-03-30 20:41:28 | 2024-03-30 21:11:33 | oldLineFineScan.cbk | 7 | 9 | 2 | Tuning scans to find lava flow drift
 Engeneering tests  |  |  |  | | |
-2021-09-03 19:01:33 | 2021-09-22 19:05:25 | sumtest-1074.ckb | 3 | 3 | 247 | Test to verify that co-adding worked as expected (this is probably good science data)
-2021-09-24 21:05:17 | 2021-09-29 21:00:48 | sumtest-1074.cbk | 3 | 3 | 84 | Test to verify that co-adding worked as expected (this is probably good science data)
+2021-09-03 19:01:33 | 2021-09-22 19:05:25 | sumtest-1074.ckb | 3 | 3 | 84 | Test to verify that co-adding worked as expected (this is probably good science data)
+2021-09-24 21:05:17 | 2021-09-29 21:00:48 | sumtest-1074.cbk | 3 | 3 | 29 | Test to verify that co-adding worked as expected (this is probably good science data)
 
 
 

@@ -1,6 +1,9 @@
 Cookbooks that were used during commissioning.
 
-(Note that at some point, we swapped from ckb to cbk, so many of the recipes repeat)
+Notes: 
+- Data are reported in two tables: the first, L1, contains the data that passed quality checks, and the second, L0, contains the raw files ingested in the pipeline.
+- At some point, we swapped from ckb to cbk, so many of the recipes repeat
+- Early in the mission, we did our lyot filter wavelength calibration **scans** on flats to find the peak transmission in the prefilter.  However, in September 2021, we switched to examining science data to identify the peak of the emission line, at 691.  This is why 691_Scan_coronal shows up in the L1 but not 1079_Scan
 
 L1 ucomp_files table  
 min(date_obs) | max(date_obs) | obs_plan | min(ntunes) | max(ntunes) | count(*) | Description
@@ -22,8 +25,8 @@ Lyot filter tuning scans on the corona  |  |  |  | | |
 2021-09-17 20:25:09 | 2021-09-19 17:54:56 | 691_Scan_coronal.ckb | 21 | 21 | 12 | Tuning scans to find any 691
 2024-03-30 20:41:28 | 2024-03-30 21:11:33 | oldLineFineScan.cbk | 7 | 9 | 5 | Tuning scans to find lava flow drift
 Engeneering tests  |  |  |  | | |
-2021-09-03 19:01:33 | 2021-09-22 19:05:25 | sumtest-1074.ckb | 3 | 3 | 247
-2021-09-24 21:05:17 | 2021-09-29 21:00:48 | sumtest-1074.cbk | 3 | 3 | 84
+2021-09-03 19:01:33 | 2021-09-22 19:05:25 | sumtest-1074.ckb | 3 | 3 | 247 | Test to verify that co-adding worked as expected (this is probably good science data)
+2021-09-24 21:05:17 | 2021-09-29 21:00:48 | sumtest-1074.cbk | 3 | 3 | 84 | Test to verify that co-adding worked as expected (this is probably good science data)
 
 
 
